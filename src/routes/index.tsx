@@ -320,8 +320,8 @@ function StatCard({
 }: {
   label: string;
   value: string;
-  caption?: string;
-  tone?: "warning" | "destructive";
+  caption?: string | undefined;
+  tone?: "warning" | "destructive" | undefined;
 }) {
   const toneClass =
     tone === "warning" ? "text-warning" : tone === "destructive" ? "text-destructive" : "";
