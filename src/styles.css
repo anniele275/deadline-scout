@@ -103,6 +103,12 @@
   --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
   --sidebar-border: oklch(0.929 0.013 255.508);
   --sidebar-ring: oklch(0.704 0.04 256.788);
+  --club: oklch(0.62 0.14 200);
+  --scholarship: oklch(0.66 0.14 150);
+  --internship: oklch(0.66 0.16 55);
+  --success: oklch(0.58 0.13 155);
+  --warning: oklch(0.68 0.16 65);
+  --surface: oklch(0.98 0.008 240);
 }
 
 .dark {
@@ -138,6 +144,12 @@
   --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.551 0.027 264.364);
+  --club: oklch(0.72 0.12 200);
+  --scholarship: oklch(0.75 0.13 150);
+  --internship: oklch(0.76 0.14 60);
+  --success: oklch(0.72 0.13 155);
+  --warning: oklch(0.78 0.14 70);
+  --surface: oklch(0.19 0.035 264);
 }
 
 @layer base {
@@ -148,5 +160,10 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
   }
 }
